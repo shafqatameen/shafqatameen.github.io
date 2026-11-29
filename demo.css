@@ -1,184 +1,895 @@
+/* ============================================
+   ⚡ thumpN AUTHENTIC NEO-POP THEME — demo.css
+   Directly matching thumpn.com screenshots
+   Vivid Cyan #00C9E6 · Pop Orange #FF5A00 · Bold Pitch Black #000000
+   ============================================ */
 
-/* styles.css */
-body {
-    background-color: #1a202c;
-    color: white;
-    font-family: Arial, sans-serif;
+/* ---------- DUAL-THEME VARIABLES ---------- */
+:root {
+    /* thumpN Signature Colors */
+    --thumpn-cyan: #00C9E6;
+    --thumpn-cyan-dark: #00A6BE;
+    --thumpn-orange: #FF5A00;
+    --thumpn-black: #000000;
+    --thumpn-white: #FFFFFF;
+    --thumpn-grey-bg: #F0F2F5;
+    --thumpn-grey-card: #E8EAEB;
+    --thumpn-border: #000000;
+
+    /* Theme-specific tokens: Dark Mode Default */
+    --bg-base: #0A0F14;
+    --bg-surface: #111820;
+    --bg-elevated: #18222D;
+    --hero-bg: #00C9E6; /* Always the signature thumpN cyan */
+    --hero-text: #000000;
+    --hero-subtitle: #111820;
+    --section-bg: #0A0F14;
+    --section-surface: #111820;
+    --text-primary: #FFFFFF;
+    --text-secondary: #A0B8C8;
+    --text-muted: #7A9AB0;
+    --border-subtle: rgba(160, 184, 200, 0.16);
+    --card-bg: #111820;
+    --card-border: rgba(160, 184, 200, 0.18);
+    --toggle-inactive-bg: #18222D;
+    --toggle-inactive-text: #A0B8C8;
+    --button-shadow: 3px 3px 0px #000000;
+
+    /* Typography */
+    --font-heading: 'Anton', 'Bricolage Grotesque', sans-serif;
+    --font-display: 'Bricolage Grotesque', sans-serif;
+    --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-theme="light"] {
+    --bg-base: #F0F2F5;
+    --bg-surface: #FFFFFF;
+    --bg-elevated: #F8FAFC;
+    --hero-bg: #00C9E6;
+    --hero-text: #000000;
+    --hero-subtitle: #111820;
+    --section-bg: #F0F2F5;
+    --section-surface: #FFFFFF;
+    --text-primary: #000000;
+    --text-secondary: #3B5266;
+    --text-muted: #627D92;
+    --border-subtle: #E2E8F0;
+    --card-bg: #FFFFFF;
+    --card-border: #000000;
+    --toggle-inactive-bg: #E8EAEB;
+    --toggle-inactive-text: #000000;
+    --button-shadow: 3px 3px 0px #000000;
+}
+
+/* ---------- RESET & BASE ---------- */
+*, *::before, *::after {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ---------- TOPBAR (thumpN CYAN NAVBAR) ---------- */
+.thumpn-topbar {
+    background-color: var(--thumpn-cyan);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.12);
+}
+
+.topbar-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+/* Tilted thumpN style logo badge */
+.thumpn-logo-badge {
+    background: var(--thumpn-orange);
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    padding: 3px 14px 4px;
+    border-radius: 6px;
+    border: 2.5px solid #000000;
+    box-shadow: 2.5px 2.5px 0px #000000;
+    display: inline-flex;
+    align-items: center;
+    transform: rotate(-3deg);
+    transition: transform 0.2s ease;
+}
+
+.thumpn-logo-badge:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.thumpn-nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.thumpn-nav-links a {
+    color: #000000;
+    font-size: 0.92rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    transition: background 0.2s ease;
+}
+
+.thumpn-nav-links a:hover {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Theme switch button */
+.theme-switch-btn {
+    background: #FFFFFF;
+    color: #000000;
+    font-family: var(--font-body);
+    font-weight: 800;
+    font-size: 0.85rem;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 6px 14px;
+    box-shadow: 2px 2px 0px #000000;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s ease;
+}
+
+.theme-switch-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+.theme-switch-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+/* Login / Partner button in thumpN style */
+.thumpn-login-btn {
+    background: #FFFFFF;
+    color: #000000;
+    font-family: var(--font-body);
+    font-weight: 800;
+    font-size: 0.85rem;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 6px 18px;
+    box-shadow: 2px 2px 0px #000000;
+    text-transform: none;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.thumpn-login-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+    background: #FFFDF8;
+}
+
+/* ---------- HERO SECTION (thumpN CYAN BANNER) ---------- */
+.thumpn-hero {
+    background-color: var(--thumpn-cyan);
+    padding: 44px 24px 70px;
+    position: relative;
+    overflow: hidden;
+    color: #000000;
+}
+
+.hero-content-grid {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-headline {
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 6.8vw, 5.2rem);
+    font-weight: 900;
+    line-height: 0.95;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    color: #000000;
+    margin-bottom: 16px;
+}
+
+/* "ONE APP." style fiery orange highlight box */
+.hero-highlight-badge {
+    background: var(--thumpn-orange);
+    color: #FFFFFF;
+    display: inline-block;
+    padding: 0 14px 4px;
+    border: 3px solid #000000;
+    border-radius: 4px;
+    box-shadow: 3.5px 3.5px 0px #000000;
+    margin-top: 6px;
+    transform: rotate(-1deg);
+}
+
+.hero-subtext {
+    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    color: #111820;
+    font-weight: 600;
+    max-width: 620px;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.hero-cta-btn {
+    display: inline-block;
+    background: #F4F0E8;
+    color: #000000;
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 12px 32px;
+    border: 2.5px solid #000000;
+    border-radius: 6px;
+    box-shadow: 3.5px 3.5px 0px #000000;
+    transition: all 0.15s ease;
+    cursor: pointer;
+}
+
+.hero-cta-btn:hover {
+    background: #FFFFFF;
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0px #000000;
+}
+
+.hero-cta-btn:active {
+    transform: translate(3px, 3px);
+    box-shadow: 0px 0px 0px #000000;
+}
+
+/* Right side card with mascot/avatar */
+.hero-right-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.mascot-peeking {
+    background: #000000;
+    width: 60px;
+    height: 40px;
+    border-radius: 30px 30px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: -4px;
+    z-index: 2;
+}
+
+.mascot-eye {
+    width: 14px;
+    height: 14px;
+    background: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mascot-pupil {
+    width: 6px;
+    height: 6px;
+    background: #000000;
+    border-radius: 50%;
+}
+
+.founder-qr-card {
+    background: #FFFFFF;
+    border: 2.5px solid #000000;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 4px 4px 0px #000000;
+    text-align: center;
+    width: 220px;
+}
+
+.founder-avatar-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #000000;
+    margin-bottom: 8px;
+}
+
+.founder-card-label {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.founder-card-sub {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #555555;
+    margin-top: 2px;
+}
+
+/* ---------- DIAGONAL SLICE WITH PHONE / "anything." ---------- */
+.thumpn-diagonal-wrap {
+    position: relative;
+    background: #00C9E6;
+    padding-bottom: 20px;
+}
+
+.thumpn-diagonal-content {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Orange diagonal stripe in background */
+.thumpn-diagonal-stripe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: linear-gradient(172deg, transparent 40%, var(--thumpn-orange) 40%, var(--thumpn-orange) 75%, transparent 75%);
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.95;
+}
+
+.anything-headline {
+    font-family: var(--font-heading);
+    font-size: clamp(3.2rem, 6vw, 4.8rem);
+    font-weight: 900;
+    line-height: 0.95;
+    color: #000000;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+}
+
+.anything-body {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #111820;
+    line-height: 1.55;
+    margin-bottom: 24px;
+    max-width: 520px;
+}
+
+.carousel-nav-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.carousel-nav-btn {
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 2px solid #000000;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px #000000;
+    transition: all 0.15s ease;
+}
+
+.carousel-nav-btn:hover {
+    background: #FFFFFF;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+/* Phone mockup matching screenshot 2 */
+.phone-mockup-frame {
+    background: #FFFFFF;
+    border: 3.5px solid #000000;
+    border-radius: 36px;
+    box-shadow: 6px 6px 0px #000000;
+    padding: 16px;
+    max-width: 330px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 3;
+}
+
+.phone-speaker-bar {
+    width: 50px;
+    height: 5px;
+    background: #000000;
+    border-radius: 4px;
+    margin: 0 auto 14px;
+}
+
+.phone-inner-card {
+    background: #F4F6F8;
+    border: 2px solid #000000;
+    border-radius: 18px;
+    padding: 16px;
+    color: #000000;
+}
+
+.phone-card-top-tag {
+    display: inline-block;
+    background: var(--thumpn-orange);
+    color: #FFFFFF;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1.5px solid #000000;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.phone-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.phone-card-desc {
+    font-size: 0.82rem;
+    color: #444444;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.phone-input-bar {
+    background: #FFFFFF;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #777777;
+}
+
+/* ---------- SECTION: "PUTTING ON A SHOW? LIST IT HERE." (thumpN TABS) ---------- */
+.thumpn-showcase-section {
+    background-color: var(--section-bg);
+    padding: 70px 24px;
+    text-align: center;
+    transition: background-color 0.25s ease;
+}
+
+.showcase-container {
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.showcase-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+    font-weight: 900;
+    line-height: 0.95;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+}
+
+.showcase-subtext {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    max-width: 650px;
+    margin: 0 auto 36px;
+    line-height: 1.5;
+}
+
+/* Segmented Tabs (identical to [ Organisers | Artist ] in screenshot!) */
+.thumpn-tabs-wrap {
+    display: inline-flex;
+    border: 3px solid #000000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0px #000000;
+    margin-bottom: 48px;
+    background: #000000;
+}
+
+.thumpn-tab-btn {
+    padding: 14px 38px;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    border: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-transform: capitalize;
+}
+
+.thumpn-tab-btn.active {
+    background-color: var(--thumpn-cyan);
+    color: #000000;
+}
+
+.thumpn-tab-btn:not(.active) {
+    background-color: var(--toggle-inactive-bg);
+    color: var(--toggle-inactive-text);
+}
+
+.thumpn-tab-btn:hover:not(.active) {
+    background-color: #DDE2E6;
+    color: #000000;
+}
+
+/* Numbered points 2-column grid (matching screenshot 1) */
+.numbered-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px 48px;
+    text-align: left;
+    margin-bottom: 60px;
+}
+
+.feature-point h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.feature-point p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ---------- CARD CONTAINERS (BROSKIESHUB & BUILDS) ---------- */
+.cards-showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 22px;
+    text-align: left;
+}
+
+.neo-card {
+    background: var(--card-bg);
+    border: 2.5px solid var(--card-border);
+    border-radius: 12px;
+    padding: 26px;
+    box-shadow: var(--button-shadow);
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.neo-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 0px #000000;
+    border-color: #000000;
+}
+
+.neo-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--thumpn-cyan);
+    color: #000000;
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    padding: 3px 10px;
+    border-radius: 4px;
+    border: 1.5px solid #000000;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.neo-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+    letter-spacing: 0.01em;
+}
+
+.neo-card p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.neo-pill-stack {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    background: var(--toggle-inactive-bg);
+    border: 1.5px solid #000000;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+/* ---------- SKILLS PILLS ---------- */
+.neo-skills-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.neo-skill-pill {
+    background: var(--card-bg);
+    border: 2px solid #000000;
+    color: var(--text-primary);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 800;
+    box-shadow: 2px 2px 0px #000000;
+    transition: all 0.15s ease;
+    cursor: default;
+}
+
+.neo-skill-pill:hover {
+    background: var(--thumpn-cyan);
+    color: #000000;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+/* ---------- ACHIEVEMENTS ---------- */
+.neo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 22px;
+}
+
+.neo-achievement-card {
+    background: var(--card-bg);
+    border: 2.5px solid #000000;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: var(--button-shadow);
+    text-align: left;
+}
+
+.neo-achievement-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+.neo-achievement-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.neo-achievement-card p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+}
+
+/* ---------- PARTNERSHIP & CONTACT ---------- */
+.contact-links-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin: 32px 0;
+}
+
+.neo-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card-bg);
+    color: var(--text-primary);
+    font-weight: 800;
+    font-size: 0.95rem;
+    padding: 12px 24px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    box-shadow: 3px 3px 0px #000000;
+    transition: all 0.15s ease;
+}
+
+.neo-contact-btn:hover {
+    background: var(--thumpn-cyan);
+    color: #000000;
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.neo-subscribe-box {
+    background: var(--card-bg);
+    border: 2.5px solid #000000;
+    border-radius: 14px;
+    box-shadow: 4px 4px 0px #000000;
+    padding: 32px;
+    max-width: 620px;
+    margin: 36px auto 0;
     text-align: center;
 }
 
-header {
-    background-color: #2d3748;
-    padding: 20px;
+.neo-subscribe-box h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--text-primary);
+    margin-bottom: 10px;
 }
 
-header img {
-    width: 160px;
-    height: 180px;
-    border-radius: 50%;
-    border: 4px solid white;
-}
-
-nav ul {
-    list-style: none;
-    padding: 0;
+.neo-subscribe-form {
     display: flex;
-    justify-content: center;
-    gap: 15px;
-}
-
-nav ul li {
-    display: inline;
-}
-
-nav ul li a {
-    color: #63b3ed;
-    text-decoration: none;
-    font-size: 1.2rem;
-}
-
-.content-section {
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 800px;
-    background-color: #2d3748;
-    border-radius: 10px;
-}
-
-ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-div.gallery {
-    display: flex;
+    gap: 10px;
+    margin-top: 18px;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
 }
 
-div.gallery img {
-    width: 100%;
-    max-width: 300px;
-    border-radius: 10px;
+.neo-input {
+    flex: 1;
+    min-width: 240px;
+    padding: 12px 18px;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: var(--font-body);
+    background: var(--bg-base);
+    color: var(--text-primary);
+    outline: none;
 }
 
-footer {
-    background-color: #2d3748;
-    padding: 10px;
-    margin-top: 20px;
+.neo-submit-btn {
+    padding: 12px 28px;
+    background: var(--thumpn-cyan);
+    color: #000000;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 900;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    box-shadow: 2px 2px 0px #000000;
+    cursor: pointer;
+    transition: all 0.15s ease;
 }
-/*🚀 Skills & Tech Stack*/
-    .skills-container {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        justify-content: center;
-        padding: 10px;
-    }
-    .skills-container span {
-        background: #1e1e2e;
-        color: #fff;
-        padding: 10px 15px;
-        border-radius: 10px;
-        font-weight: bold;
-        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+
+.neo-submit-btn:hover {
+    background: #00B5CF;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px #000000;
+}
+
+/* ---------- FOOTER ---------- */
+.thumpn-footer {
+    background: #000000;
+    color: #FFFFFF;
+    padding: 32px 24px;
+    text-align: center;
+    border-top: 3px solid #000000;
+}
+
+.thumpn-footer p {
+    font-size: 0.92rem;
+    color: #A0B8C8;
+}
+
+.thumpn-footer a {
+    color: var(--thumpn-cyan);
+    font-weight: 800;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 860px) {
+    .thumpn-nav-links {
+        display: none;
     }
 
-
-    .highlight {
-        color: #ff9800;
-        font-weight: bold;
-    }
-    /*🚀 Projects & Experience*/
-    .project-container {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-    }
-    .project {
-        background: #1e1e2e;
-        color: #fff;
-        padding: 15px;
-        border-radius: 10px;
-        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
-    }
-    .project h3 {
-        margin: 0 0 5px 0;
-    }
-    .tech-stack {
-        display: block;
-        margin-top: 8px;
-        font-size: 0.9em;
-        color: #ff9800;
-        font-weight: bold;
-    }
-
-    .gallery {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 20px;
-        justify-content: center;
-    }
-    .achievement {
-        background: #1e1e2e;
-        color: #fff;
-        padding: 15px;
-        border-radius: 12px;
+    .hero-content-grid {
+        grid-template-columns: 1fr;
         text-align: center;
-        width: 300px;
-        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
-        transition: transform 0.3s ease-in-out;
-    }
-    .achievement img {
-        width: 100%;
-        border-radius: 8px;
-    }
-    .achievement h3 {
-        margin: 10px 0 5px;
-    }
-    .achievement:hover {
-        transform: scale(1.05);
     }
 
-/* 🔥 Background Canvas */
-#bgCanvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-}
-
-/* 🐉 Floating Dragon Animation */
-.dragon {
-    position: fixed;
-    bottom: 10%;
-    left: -150px;
-    width: 150px;
-    height: 100px;
-    background: url("content/dragon.png") no-repeat;
-    background-size: contain;
-    animation: dragonFly 10s infinite linear;
-}
-
-@keyframes dragonFly {
-    0% {
-        left: -150px;
-        opacity: 0;
-        transform: rotate(0deg);
+    .hero-subtext {
+        margin-left: auto;
+        margin-right: auto;
     }
-    50% {
-        left: 50%;
-        opacity: 1;
-        transform: rotate(5deg);
+
+    .hero-right-card {
+        margin-top: 20px;
     }
-    100% {
-        left: 120%;
-        opacity: 0;
-        transform: rotate(0deg);
+
+    .thumpn-diagonal-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .carousel-nav-arrows {
+        justify-content: center;
+    }
+
+    .numbered-features-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cards-showcase-grid {
+        grid-template-columns: 1fr;
     }
 }

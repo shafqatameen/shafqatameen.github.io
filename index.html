@@ -4,169 +4,381 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Primary Meta Tags -->
-    <title>Shafqat Ameen Mir | AI, ML, Finance & Investment Projects</title>
-    <meta name="description" content="Explore cutting-edge AI, Machine Learning, Finance, and Investment projects by Shafqat Ameen Mir. Research Intern @MulticoreWare. Portfolio Management, Sensor Fusion, and Robotics.">
-    <meta name="keywords" content="AI projects, Machine Learning, Investment Strategies, Sensor Fusion, Finance, Portfolio Management, Open3D, Data Science, Robotics">
+    <title>Shafqat Ameen Mir | Founder & Product Strategist | BroskiesHub</title>
+    <meta name="description" content="Shafqat Ameen Mir — Co-Founder & Product Strategist at BroskiesHub LLP. Building enterprise software, SkillCurve LMS, and frontier deep tech AI systems.">
+    <meta name="keywords" content="Shafqat Ameen Mir, BroskiesHub, Founder, Co-Founder, Product Strategist, Venture Builder, AI Systems, SkillCurve LMS">
     <meta name="author" content="Shafqat Ameen Mir">
     <meta name="robots" content="index, follow">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Open Graph (OG) for Social Media -->
-    <meta property="og:title" content="Shafqat Ameen Mir | AI & Finance Projects">
-    <meta property="og:description" content="Discover AI, ML, Finance, and Sensor Fusion projects. Research Intern @MulticoreWare.">
+    <meta name="theme-color" content="#00C9E6">
+
+    <!-- Open Graph (OG) -->
+    <meta property="og:title" content="Shafqat Ameen Mir | Founder & Product Strategist | BroskiesHub">
+    <meta property="og:description" content="Co-Founder & Product Strategist at BroskiesHub LLP. Architecting enterprise software platforms, AI systems, and venture-scale digital products.">
     <meta property="og:image" content="https://meerinvestment.online/assets/preview.jpg">
     <meta property="og:url" content="https://meerinvestment.online">
     <meta property="og:type" content="website">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Shafqat Ameen Mir | AI & Finance Projects">
-    <meta name="twitter:description" content="Explore AI, ML, and Finance innovations.">
-    <meta name="twitter:image" content="https://meerinvestment.online/assets/preview.jpg">
 
-    <title>Shafqat Ameen - Portfolio</title>
+    <!-- Fonts: Anton (punchy condensed uppercase as in thumpN) + Bricolage Grotesque + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800;12..96,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="demo.css">
-    <script defer src="script.js"></script>
 
-
+    <!-- Pre-render theme check to prevent flash -->
+    <script>
+        (function() {
+            try {
+                const saved = localStorage.getItem('shafqat_theme');
+                if (saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch(e) {}
+        })();
+    </script>
 </head>
 <body>
-    <canvas id="bgCanvas"></canvas>
-    <div class="dragon"></div>
 
-    <header>
-        <img src="content/formal.jpg" alt="Shafqat Ameen">
-        <h1>Shafqat Ameen Mir</h1>
-        <p>AI/ML Enthusiast | Full-Stack Developer | Robotics | Finance</p>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- ======== TOPBAR (thumpN CYAN NAVBAR) ======== -->
+    <nav class="thumpn-topbar">
+        <div class="topbar-container">
+            <a href="#" class="thumpn-logo-badge">shafqat</a>
+            <ul class="thumpn-nav-links">
+                <li><a href="#about">vision</a></li>
+                <li><a href="#showcase">ventures</a></li>
+                <li><a href="#skills">capabilities</a></li>
+                <li><a href="#achievements">track record</a></li>
+                <li><a href="#contact">partner</a></li>
             </ul>
-        </nav>
+            <div class="topbar-right">
+                <button id="themeToggle" class="theme-switch-btn" aria-label="Toggle Theme" title="Switch Theme">
+                    <span id="themeIcon">🌙</span>
+                    <span id="themeText">Dark</span>
+                </button>
+                <a href="#contact" class="thumpn-login-btn">Partner ⚡</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ======== HERO SECTION (MATCHING SCREENSHOT 1) ======== -->
+    <header class="thumpn-hero">
+        <div class="hero-content-grid">
+            <div class="hero-left">
+                <h1 class="hero-headline">
+                    EVERY ENTERPRISE SYSTEM.<br>
+                    <span class="hero-highlight-badge">ONE FOUNDER.</span>
+                </h1>
+                <p class="hero-subtext">
+                    Not sure how to build it? Just ask. From frontier AI prototypes to mission-critical enterprise systems at BroskiesHub.
+                </p>
+                <a href="#contact" class="hero-cta-btn">GET IN TOUCH</a>
+            </div>
+
+            <div class="hero-right-card">
+                <!-- Peeking Mascot Eyes (thumpN signature) -->
+                <div class="mascot-peeking">
+                    <div class="mascot-eye"><div class="mascot-pupil"></div></div>
+                    <div class="mascot-eye"><div class="mascot-pupil"></div></div>
+                </div>
+                <div class="founder-qr-card">
+                    <img src="content/formal.jpg" alt="Shafqat Ameen Mir" class="founder-avatar-img">
+                    <div class="founder-card-label">Shafqat Ameen Mir</div>
+                    <div class="founder-card-sub">Co-Founder @ BroskiesHub LLP</div>
+                </div>
+            </div>
+        </div>
     </header>
-    
-    <section id="about" class="content-section">
-        <h2>🚀 About Me</h2>
-        <p>
-            Hey there! I'm <strong>Shafqat Ameen Mir</strong>, an <span class="highlight">AI/ML enthusiast</span> with a passion for 
-            <span class="highlight">machine learning, robotics, and finance</span>. 
-            Always pushing boundaries in <strong>AI, automation, and investment tech</strong>. 
-        </p>
-        <p>
-            🔹 Skilled in <span class="highlight">Python, TensorFlow, OpenCV, and full-stack development</span>.  
-            <br>🔹 Ranked <strong>#2</strong> in <strong>B.Tech IT (2022–2023)</strong>.  
-            <br>🔹 Building AI-driven solutions for <span class="highlight">finance, robotics, and sustainability</span>.  
-        </p>
-        <p>
-            Currently working on: <span class="highlight">Prosthetic Robotic Limbs</span>, 
-            <span class="highlight">AI-powered financial tools</span>, and <span class="highlight">Kachra Seth App</span> ♻️.
-        </p>
-    </section>
-    
-    <section id="projects" class="content-section">
-        <h2>🚀 Projects & Experience</h2>
-        <div class="project-container">
-            <div class="project">
-                <h3>🦾 Prosthetic Robotic Limb</h3>
-                <p>BCI-controlled limb for paraplegic patients using <strong>EEG signal processing, AI-driven motion control, and real-time sensor fusion</strong>.</p>
-                <span class="tech-stack">Python | OpenCV | ROS | Embedded Systems</span>
+
+    <!-- ======== DIAGONAL ORANGE SLICE: "anything." (MATCHING SCREENSHOT 2) ======== -->
+    <div class="thumpn-diagonal-wrap" id="about">
+        <div class="thumpn-diagonal-stripe"></div>
+        <div class="thumpn-diagonal-content">
+            <div class="anything-text-block">
+                <h2 class="anything-headline">anything.</h2>
+                <p class="anything-body">
+                    Say you're in need of an enterprise LMS, deep computer vision, or automated security testing — BroskiesHub figures it out with you, like a tech partner who's weirdly good at shipping fast.
+                </p>
+                <div class="carousel-nav-arrows">
+                    <button class="carousel-nav-btn" onclick="switchTab('ventures')">&lt;</button>
+                    <button class="carousel-nav-btn" onclick="switchTab('rd')">&gt;</button>
+                </div>
             </div>
-    
-            <div class="project">
-                <h3>🔬 Camera-LiDAR Sensor Fusion</h3>
-                <p>Integrating <strong>LiDAR depth mapping with computer vision</strong> for enhanced autonomous perception in robotics and AI-driven systems.</p>
-                <span class="tech-stack">Open3D | Point Cloud Processing | Deep Learning</span>
+
+            <!-- Phone Mockup Frame (matching screenshot 2) -->
+            <div class="phone-mockup-frame">
+                <div class="phone-speaker-bar"></div>
+                <div class="phone-inner-card">
+                    <span class="phone-card-top-tag">FLAGSHIP SAAS</span>
+                    <h3 class="phone-card-title">SkillCurve LMS</h3>
+                    <p class="phone-card-desc">
+                        Full-stack learning infrastructure with automated student progress analytics, multi-tenant governance, and automated certification pipelines.
+                    </p>
+                    <div class="phone-input-bar">
+                        <span>Deploying with BroskiesHub...</span>
+                        <span>⚡</span>
+                    </div>
+                </div>
             </div>
-    
-            <div class="project">
-                <h3>🌐 Domain Analyzer Web App</h3>
-                <p>A cybersecurity tool retrieving <strong>WHOIS, DNS records, and security status</strong> with automated reporting.</p>
-                <span class="tech-stack">Flask | APIs | Python | VirusTotal</span>
+        </div>
+    </div>
+
+    <!-- ======== SECTION: "PUTTING ON A SHOW? LIST IT HERE." (MATCHING SCREENSHOT 1) ======== -->
+    <section class="thumpn-showcase-section" id="showcase">
+        <div class="showcase-container">
+            <h2 class="showcase-heading">
+                BUILDING A PRODUCT?<br>
+                PARTNER WITH US.
+            </h2>
+            <p class="showcase-subtext">
+                Reach institutions and enterprises looking for high-performance software, and ship real products from day one.
+            </p>
+
+            <!-- Segmented Tabs: [ Organisers | Artist ] style -->
+            <div class="thumpn-tabs-wrap">
+                <button class="thumpn-tab-btn active" id="tabVentures" onclick="switchTab('ventures')">Ventures (BroskiesHub)</button>
+                <button class="thumpn-tab-btn" id="tabRD" onclick="switchTab('rd')">Frontier AI &amp; R&amp;D</button>
             </div>
-    
-            <div class="project">
-                <h3>📊 AI-Powered Economic Dashboard</h3>
-                <p>Live stock market analysis with **automated financial insights, trend predictions, and interactive visualizations**.</p>
-                <span class="tech-stack">Python | Plotly | Machine Learning | API Integration</span>
+
+            <!-- 4 Numbered Features Grid (matching screenshot 1) -->
+            <div class="numbered-features-grid">
+                <div class="feature-point">
+                    <h3>1. Enterprise Scalability</h3>
+                    <p>Turn digital bottlenecks into high-throughput microservices, responsive web portals, and cross-platform mobile apps.</p>
+                </div>
+                <div class="feature-point">
+                    <h3>2. Flagship SkillCurve LMS</h3>
+                    <p>Modern enterprise learning management infrastructure architected for multi-tier access, automated evaluations &amp; compliance.</p>
+                </div>
+                <div class="feature-point">
+                    <h3>3. Security &amp; Zero-Downtime QA</h3>
+                    <p>Comprehensive penetration audits, distributed load simulations, and stress tests before your users ever see a bug.</p>
+                </div>
+                <div class="feature-point">
+                    <h3>4. Institutional Deployments</h3>
+                    <p>Proven track record delivering systems for CDAC Bengaluru, Madras Diabetes Research Foundation, and Lakshmi Hospital Group.</p>
+                </div>
             </div>
-    
-            <div class="project">
-                <h3>♻️ Kachra Seth – Sustainable Waste Management</h3>
-                <p>A platform for selling household scrap, optimizing waste collection with **AI-powered logistics & mobile payments**.</p>
-                <span class="tech-stack">Web & Mobile App | Data Analytics | Automation</span>
+
+            <!-- Cards Container: Ventures vs R&D Tab Content -->
+            <div id="contentVentures" class="cards-showcase-grid">
+                <div class="neo-card">
+                    <span class="neo-badge">SAAS FLAGSHIP</span>
+                    <h3>SkillCurve LMS</h3>
+                    <p>Proprietary enterprise learning management platform built from the ground up for course administration, real-time analytics, and automated credentialing.</p>
+                    <span class="neo-pill-stack">Full-Stack · EdTech SaaS · Concurrency</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">ENGINEERING</span>
+                    <h3>Enterprise Web &amp; Mobile Systems</h3>
+                    <p>High-performance web applications and native cross-platform mobile interfaces engineered for frictionless user experience and high data throughput.</p>
+                    <span class="neo-pill-stack">React · Node.js · Scalable Backends</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">SECURITY &amp; QA</span>
+                    <h3>Automated Stress &amp; Penetration Testing</h3>
+                    <p>Enterprise software verification suite: Load testing, stress testing, penetration audits, and security vulnerability hardening for mission-critical software.</p>
+                    <span class="neo-pill-stack">QA Automation · Security Audits · Testing</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">CLIENT PORTFOLIO</span>
+                    <h3>National &amp; Healthcare Clients</h3>
+                    <p>Delivered customized software architectures for CDAC Bengaluru (national advanced computing), Madras Diabetes Research Foundation, and Lakshmi Hospital.</p>
+                    <span class="neo-pill-stack">Govt R&amp;D · Healthcare · Enterprise Scale</span>
+                </div>
+            </div>
+
+            <!-- R&D Content (toggled via tab) -->
+            <div id="contentRD" class="cards-showcase-grid" style="display: none;">
+                <div class="neo-card">
+                    <span class="neo-badge">RESEARCH</span>
+                    <h3>MulticoreWare AI/ML Research</h3>
+                    <p>Investigated edge AI perception, high-throughput deep neural networks, YOLO object detection architectures, and real-time computer vision pipelines.</p>
+                    <span class="neo-pill-stack">Python · OpenCV · YOLOv8 · Deep Learning</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">NEUROTECH</span>
+                    <h3>BCI Neuro-Prosthetic Robotic Limb</h3>
+                    <p>Engineered an assistive robotic prosthesis driven by Brain-Computer Interface (EEG) signal processing, machine learning motion control, and sensor fusion.</p>
+                    <span class="neo-pill-stack">BCI / EEG · ROS · Embedded Systems</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">PERCEPTION</span>
+                    <h3>3D LiDAR &amp; Camera Sensor Fusion</h3>
+                    <p>Spatial fusion algorithms synthesizing 3D point cloud LiDAR data with RGB visual streams for autonomous robotic depth and navigation perception.</p>
+                    <span class="neo-pill-stack">Open3D · Point Cloud · Spatial AI</span>
+                </div>
+                <div class="neo-card">
+                    <span class="neo-badge">GREENTECH</span>
+                    <h3>Kachra Seth Circular Economy</h3>
+                    <p>Smart scrap collection logistics platform with algorithmic route optimization, dynamic pricing models, and mobile payment settlement.</p>
+                    <span class="neo-pill-stack">GreenTech · Algorithmic Logistics · Mobile</span>
+                </div>
             </div>
         </div>
     </section>
-    
-    <section id="skills" class="content-section">
-        <h2>🚀 Skills & Tech Stack</h2>
-        <div class="skills-container">
-            <span>💻 Python, C++, JavaScript</span>
-            <span>🤖 Machine Learning (TensorFlow, OpenCV, Open3D)</span>
-            <span>📊 Data Science (Visualization, Portfolio Management, Economic Analytics)</span>
-            <span>🔬 Robotics & Embedded Systems (ROS, Arduino, Sensor Fusion, BCI)</span>
-            <span>🌐 Web & Software Dev (GitHub, APIs, Hosting)</span>
-            <span>🛡️ Blockchain & Cybersecurity (Security Assessment, Smart Contracts)</span>
-        </div>
-    </section>
-    
-    
-    <section id="achievements" class="content-section">
-        <h2>🏆 Achievements</h2>
-        <div class="gallery">
-            <div class="achievement">
-                <img src="content/achivement_bot.jpg" alt="Hackathon Win">
-                <h3>🥇 1st Place - Build-A-Bot Hackathon 2024</h3>
-                <p>Designed an AI-powered bot leveraging **ML, automation, and real-time analytics**.</p>
-            </div>
-            <div class="achievement">
-                <img src="content/2nd_position_2nd_yr.jpg" alt="Academic Rank">
-                <h3>🥈 2nd Rank - B.Tech IT (2022-2023)</h3>
-                <p>Ranked among the **top performers**, excelling in **AI, ML, and robotics**.</p>
-            </div>
-            <div class="achievement">
-                <img src="content/TechieSlayer_achievement.jpg" alt="Techie Slayer">
-                <h3>🥉 3rd Place - Techie Slayer Competition 2023</h3>
-                <p>Competed in a high-level **coding & problem-solving challenge**, securing the podium finish.</p>
+
+    <!-- ======== CAPABILITIES / ARSENAL ======== -->
+    <section class="thumpn-showcase-section" id="skills" style="border-top: 2.5px solid #000000;">
+        <div class="showcase-container">
+            <h2 class="showcase-heading">ARSENAL &amp; CAPABILITIES.</h2>
+            <p class="showcase-subtext">The technical foundation and executive capabilities backing our product builds.</p>
+            <div class="neo-skills-wrap">
+                <span class="neo-skill-pill">🏢 Venture Building</span>
+                <span class="neo-skill-pill">🚀 Product Strategy &amp; GTM</span>
+                <span class="neo-skill-pill">🏛️ Systems Architecture</span>
+                <span class="neo-skill-pill">🧠 Deep Learning &amp; Computer Vision</span>
+                <span class="neo-skill-pill">🎯 YOLOv8 &amp; OpenCV</span>
+                <span class="neo-skill-pill">🧬 LiDAR &amp; Sensor Fusion</span>
+                <span class="neo-skill-pill">🤖 ROS Robotics</span>
+                <span class="neo-skill-pill">🧠 BCI / EEG Neurotech</span>
+                <span class="neo-skill-pill">🐍 Python Engineering</span>
+                <span class="neo-skill-pill">⚡ High-Performance C++</span>
+                <span class="neo-skill-pill">⚛️ Enterprise React &amp; Node</span>
+                <span class="neo-skill-pill">🛡️ Penetration &amp; Load Testing</span>
+                <span class="neo-skill-pill">🎓 SaaS Platform Architecture</span>
             </div>
         </div>
     </section>
-    
-    <section id="contact" class="content-section">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:shafqatameen316@gmail.com">shafqatameen316@gmail.com</a></p>
-        <p><a href="https://www.linkedin.com/in/shafqat-ameen" target="_blank">LinkedIn</a></p>
-        <p><a href="https://github.com/shafqatameen" target="_blank">GitHub</a></p>
-    
-        <h3>Subscribe for Updates</h3>
-        <form id="emailForm">
-            <input type="email" id="emailInput" placeholder="Enter your email" required>
-            <button type="submit">Subscribe</button>
-        </form>
-    
-        <p id="successMessage" style="display: none; color: green;">Thank you for subscribing!</p>
+
+    <!-- ======== ACHIEVEMENTS / TRACK RECORD ======== -->
+    <section class="thumpn-showcase-section" id="achievements" style="border-top: 2.5px solid #000000;">
+        <div class="showcase-container">
+            <h2 class="showcase-heading">PROVEN TRACK RECORD.</h2>
+            <p class="showcase-subtext">Competitive milestones, hackathon podiums, and disciplined technical rigor.</p>
+            <div class="neo-gallery">
+                <div class="neo-achievement-card">
+                    <img src="content/achivement_bot.jpg" alt="1st Place Champion Build-A-Bot">
+                    <h3>🥇 1st Place Champion — Build-A-Bot National Hackathon 2024</h3>
+                    <p>Architected and pitched an autonomous AI automation bot with real-time analytics under rapid hackathon sprint conditions.</p>
+                </div>
+                <div class="neo-achievement-card">
+                    <img src="content/2nd_position_2nd_yr.jpg" alt="Academic Rank #2">
+                    <h3>🥈 Academic Merit #2 — B.Tech Information Technology</h3>
+                    <p>Ranked #2 in the entire cohort at Kalasalingam Academy of Research and Education, establishing a deep mathematical and CS foundation.</p>
+                </div>
+                <div class="neo-achievement-card">
+                    <img src="content/TechieSlayer_achievement.jpg" alt="Techie Slayer Podium">
+                    <h3>🥉 Podium Finish — Techie Slayer National Tournament</h3>
+                    <p>Secured top podium honors in an algorithmic programming tournament evaluating complex computational algorithms and debugging.</p>
+                </div>
+            </div>
+        </div>
     </section>
-    
-    
-    <footer>
-        <p>&copy; 2025 Shafqat Ameen Mir. All rights reserved.</p>
+
+    <!-- ======== CONTACT & PARTNERSHIP ======== -->
+    <section class="thumpn-showcase-section" id="contact" style="border-top: 2.5px solid #000000;">
+        <div class="showcase-container">
+            <h2 class="showcase-heading">LET'S BUILD TOGETHER.</h2>
+            <p class="showcase-subtext">Have an enterprise project, looking for software engineering with BroskiesHub, or exploring venture collaboration? Reach out directly.</p>
+
+            <div class="contact-links-grid">
+                <a href="mailto:shafqatameen316@gmail.com" class="neo-contact-btn">📧 Direct Email</a>
+                <a href="https://www.linkedin.com/in/shafqat-ameen" target="_blank" class="neo-contact-btn">💼 LinkedIn Profile</a>
+                <a href="https://broskieshub.com" target="_blank" class="neo-contact-btn">🏢 BroskiesHub Portal ↗</a>
+                <a href="https://github.com/shafqatameen" target="_blank" class="neo-contact-btn">🐙 GitHub Engineering</a>
+            </div>
+
+            <div class="neo-subscribe-box">
+                <h3>STAY IN THE DISPATCH LOOP</h3>
+                <p style="color:var(--text-secondary); font-size:0.95rem;">Receive occasional dispatches on product launches, deep tech prototypes, and venture milestones.</p>
+                <form id="emailForm" class="neo-subscribe-form">
+                    <input type="email" id="emailInput" class="neo-input" placeholder="Enter your business email..." required>
+                    <button type="submit" class="neo-submit-btn">SUBSCRIBE ⚡</button>
+                </form>
+                <p id="successMessage" style="display: none; color: #00A6BE; margin-top: 14px; font-weight: 800;">You're subscribed to founder updates. Welcome aboard! 🚀</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer class="thumpn-footer">
+        <p>© 2025 <strong>Shafqat Ameen Mir</strong> · Co-Founder &amp; Product Strategist @ <a href="https://broskieshub.com" target="_blank">BroskiesHub LLP</a></p>
+        <p style="margin-top: 8px; font-size: 0.8rem; color: #777777;">thumpN aesthetic · Built with caffeine, clarity &amp; high-impact execution.</p>
     </footer>
 
+    <!-- ======== JAVASCRIPT ======== -->
     <script>
-        document.querySelectorAll('nav ul li a').forEach(anchor => {
+        // Tab switching logic (Organisers | Artist style)
+        function switchTab(tab) {
+            const btnVentures = document.getElementById('tabVentures');
+            const btnRD = document.getElementById('tabRD');
+            const contentVentures = document.getElementById('contentVentures');
+            const contentRD = document.getElementById('contentRD');
+
+            if (tab === 'ventures') {
+                btnVentures.classList.add('active');
+                btnRD.classList.remove('active');
+                contentVentures.style.display = 'grid';
+                contentRD.style.display = 'none';
+            } else {
+                btnRD.classList.add('active');
+                btnVentures.classList.remove('active');
+                contentRD.style.display = 'grid';
+                contentVentures.style.display = 'none';
+            }
+        }
+
+        // Dual Theme Logic (thumpN Light Default <-> Dark)
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const themeText = document.getElementById('themeText');
+        const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+
+        function updateThemeUI(theme) {
+            if (theme === 'dark') {
+                themeIcon.textContent = '☀️';
+                themeText.textContent = 'White';
+                if (metaThemeColor) metaThemeColor.setAttribute('content', '#0A0F14');
+            } else {
+                themeIcon.textContent = '🌙';
+                themeText.textContent = 'Dark';
+                if (metaThemeColor) metaThemeColor.setAttribute('content', '#00C9E6');
+            }
+        }
+
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            try {
+                localStorage.setItem('shafqat_theme', theme);
+            } catch(e) {}
+            updateThemeUI(theme);
+        }
+
+        const activeTheme = document.documentElement.getAttribute('data-theme') || 'light';
+        updateThemeUI(activeTheme);
+
+        if (themeToggle) {
+            themeToggle.addEventListener('click', () => {
+                const current = document.documentElement.getAttribute('data-theme') || 'light';
+                const next = current === 'dark' ? 'light' : 'dark';
+                setTheme(next);
+            });
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href').substring(1);
-                document.getElementById(targetId).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const href = this.getAttribute('href');
+                if (href.length > 1) {
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
             });
         });
+
+        // Form submit
+        const form = document.getElementById('emailForm');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                document.getElementById('successMessage').style.display = 'block';
+                form.reset();
+            });
+        }
     </script>
 </body>
 </html>
