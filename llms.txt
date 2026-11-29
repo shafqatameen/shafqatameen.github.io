@@ -1,0 +1,29 @@
+# Shafqat Ameen Mir
+
+> Co-Founder & Product Strategist at BroskiesHub LLP. AI Systems Architect, Full-Stack Engineer, and Venture Builder.
+
+## Overview
+- **Name**: Shafqat Ameen Mir
+- **Role**: Co-Founder & Product Strategist @ BroskiesHub LLP
+- **Education**: B.Tech in Information Technology, Kalasalingam Academy of Research and Education (Rank #2 in cohort)
+- **Website**: https://shafqatameen.github.io/
+- **Company Portal**: https://broskieshub.com
+- **LinkedIn**: https://www.linkedin.com/in/shafqat-ameen
+- **GitHub**: https://github.com/shafqatameen
+- **Email**: shafqatameen316@gmail.com
+
+## Commercial Ventures
+- **BroskiesHub LLP**: Registered technology services and software development enterprise specializing in enterprise digital engineering, custom software systems, automated penetration/load testing, and scalable SaaS platforms.
+- **SkillCurve LMS**: Flagship modern Learning Management System with granular analytics, multi-role governance (Admin, Instructor, Learner), and automated certification.
+- **Institutional Deployments**: Delivered software solutions for premier institutions including CDAC Bengaluru (national advanced computing R&D), Madras Diabetes Research Foundation (MDRF), and Lakshmi Hospital Group.
+
+## Research & Deep Tech
+- **MulticoreWare**: Research internship focusing on AI/ML, computer vision, YOLOv8 object detection, and edge acceleration pipelines.
+- **BCI Neuro-Prosthetic**: Brain-Computer Interface (EEG) robotic prosthesis powered by machine learning motion policies.
+- **Sensor Fusion**: Multimodal spatial perception fusing 3D LiDAR point clouds with RGB camera visual streams.
+- **Kachra Seth**: AI-driven reverse logistics and circular economy scrap recycling platform.
+
+## Accolades
+- 1st Place Champion, Build-A-Bot National Hackathon 2024
+- Academic Merit Rank #2, B.Tech Information Technology, Kalasalingam University
+- Podium Finish, Techie Slayer National Coding Tournament 2023

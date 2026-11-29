@@ -1,0 +1,21 @@
+{
+  "name": "Shafqat Ameen Mir | Founder & Product Strategist",
+  "short_name": "SAM",
+  "description": "Co-Founder & Product Strategist @ BroskiesHub LLP. Building enterprise software, SkillCurve LMS, and frontier deep tech AI systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00C9E6",
+  "theme_color": "#00C9E6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/content/formal.jpg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
